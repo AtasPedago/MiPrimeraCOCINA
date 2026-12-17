@@ -1,0 +1,550 @@
+receta;posicion;ingrediente;archivo opcional;estado
+001;01;2 rebanadas de pan;assets/ingredientes/001-01.webp;pendiente
+001;02;1 huevo;assets/ingredientes/001-02.webp;pendiente
+001;03;½ aguacate (70 g);assets/ingredientes/001-03.webp;pendiente
+001;04;1 cucharadita de aceite;assets/ingredientes/001-04.webp;pendiente
+001;05;1 pizca de sal;assets/ingredientes/001-05.webp;pendiente
+001;06;1 cucharadita de jugo de limón;assets/ingredientes/001-06.webp;pendiente
+002;01;½ taza de avena (40 g);assets/ingredientes/002-01.webp;pendiente
+002;02;1 taza de leche (240 ml);assets/ingredientes/002-02.webp;pendiente
+002;03;1 banana pequeña;assets/ingredientes/002-03.webp;pendiente
+002;04;¼ cucharadita de canela;assets/ingredientes/002-04.webp;pendiente
+003;01;2 huevos;assets/ingredientes/003-01.webp;pendiente
+003;02;1 tomate pequeño (100 g);assets/ingredientes/003-02.webp;pendiente
+003;03;1 cucharadita de aceite;assets/ingredientes/003-03.webp;pendiente
+003;04;1 pizca de sal;assets/ingredientes/003-04.webp;pendiente
+003;05;2 rebanadas de pan;assets/ingredientes/003-05.webp;pendiente
+004;01;170 g de yogur natural;assets/ingredientes/004-01.webp;pendiente
+004;02;1 manzana pequeña;assets/ingredientes/004-02.webp;pendiente
+004;03;3 cucharadas de avena;assets/ingredientes/004-03.webp;pendiente
+004;04;1 cucharadita de miel;assets/ingredientes/004-04.webp;pendiente
+005;01;1 banana madura;assets/ingredientes/005-01.webp;pendiente
+005;02;1 huevo;assets/ingredientes/005-02.webp;pendiente
+005;03;4 cucharadas de avena molida (30 g);assets/ingredientes/005-03.webp;pendiente
+005;04;1 cucharadita de aceite;assets/ingredientes/005-04.webp;pendiente
+006;01;2 rebanadas de pan;assets/ingredientes/006-01.webp;pendiente
+006;02;40 g de queso;assets/ingredientes/006-02.webp;pendiente
+006;03;½ tomate;assets/ingredientes/006-03.webp;pendiente
+006;04;1 cucharadita de mantequilla;assets/ingredientes/006-04.webp;pendiente
+007;01;½ taza de harina de maíz precocida (60 g);assets/ingredientes/007-01.webp;pendiente
+007;02;½ taza de agua tibia (120 ml);assets/ingredientes/007-02.webp;pendiente
+007;03;1 pizca de sal;assets/ingredientes/007-03.webp;pendiente
+007;04;40 g de queso;assets/ingredientes/007-04.webp;pendiente
+007;05;1 cucharadita de aceite;assets/ingredientes/007-05.webp;pendiente
+008;01;2 huevos;assets/ingredientes/008-01.webp;pendiente
+008;02;30 g de queso;assets/ingredientes/008-02.webp;pendiente
+008;03;1 taza de espinaca (30 g);assets/ingredientes/008-03.webp;pendiente
+008;04;1 cucharadita de aceite;assets/ingredientes/008-04.webp;pendiente
+008;05;1 pizca de sal;assets/ingredientes/008-05.webp;pendiente
+009;01;1 banana;assets/ingredientes/009-01.webp;pendiente
+009;02;200 ml de leche;assets/ingredientes/009-02.webp;pendiente
+009;03;2 cucharadas de avena;assets/ingredientes/009-03.webp;pendiente
+009;04;¼ cucharadita de canela;assets/ingredientes/009-04.webp;pendiente
+010;01;2 rebanadas de pan;assets/ingredientes/010-01.webp;pendiente
+010;02;1 huevo;assets/ingredientes/010-02.webp;pendiente
+010;03;3 cucharadas de leche;assets/ingredientes/010-03.webp;pendiente
+010;04;¼ cucharadita de canela;assets/ingredientes/010-04.webp;pendiente
+010;05;1 cucharadita de mantequilla;assets/ingredientes/010-05.webp;pendiente
+011;01;½ taza de avena (40 g);assets/ingredientes/011-01.webp;pendiente
+011;02;150 ml de leche;assets/ingredientes/011-02.webp;pendiente
+011;03;2 cucharadas de yogur natural;assets/ingredientes/011-03.webp;pendiente
+011;04;½ manzana;assets/ingredientes/011-04.webp;pendiente
+011;05;¼ cucharadita de canela;assets/ingredientes/011-05.webp;pendiente
+012;01;2 huevos;assets/ingredientes/012-01.webp;pendiente
+012;02;2 tortillas de maíz;assets/ingredientes/012-02.webp;pendiente
+012;03;½ tomate;assets/ingredientes/012-03.webp;pendiente
+012;04;1 cucharadita de aceite;assets/ingredientes/012-04.webp;pendiente
+012;05;1 pizca de sal;assets/ingredientes/012-05.webp;pendiente
+013;01;1 banana pequeña;assets/ingredientes/013-01.webp;pendiente
+013;02;½ manzana;assets/ingredientes/013-02.webp;pendiente
+013;03;120 g de yogur natural;assets/ingredientes/013-03.webp;pendiente
+013;04;1 cucharada de mantequilla de maní;assets/ingredientes/013-04.webp;pendiente
+013;05;1 cucharada de avena;assets/ingredientes/013-05.webp;pendiente
+014;01;1 papa pequeña (150 g);assets/ingredientes/014-01.webp;pendiente
+014;02;1 huevo;assets/ingredientes/014-02.webp;pendiente
+014;03;1 cucharada de aceite;assets/ingredientes/014-03.webp;pendiente
+014;04;1 pizca de sal;assets/ingredientes/014-04.webp;pendiente
+015;01;2 rebanadas de pan;assets/ingredientes/015-01.webp;pendiente
+015;02;60 g de ricota;assets/ingredientes/015-02.webp;pendiente
+015;03;1 cucharadita de miel;assets/ingredientes/015-03.webp;pendiente
+015;04;½ pera;assets/ingredientes/015-04.webp;pendiente
+015;05;1 pizca de canela;assets/ingredientes/015-05.webp;pendiente
+016;01;½ taza de arroz (90 g);assets/ingredientes/016-01.webp;pendiente
+016;02;120 g de pechuga de pollo;assets/ingredientes/016-02.webp;pendiente
+016;03;½ zanahoria;assets/ingredientes/016-03.webp;pendiente
+016;04;¼ cebolla;assets/ingredientes/016-04.webp;pendiente
+016;05;1 taza de agua;assets/ingredientes/016-05.webp;pendiente
+016;06;1 cucharadita de aceite;assets/ingredientes/016-06.webp;pendiente
+016;07;¼ cucharadita de sal;assets/ingredientes/016-07.webp;pendiente
+017;01;½ taza de lentejas secas (90 g);assets/ingredientes/017-01.webp;pendiente
+017;02;1 papa pequeña;assets/ingredientes/017-02.webp;pendiente
+017;03;¼ cebolla;assets/ingredientes/017-03.webp;pendiente
+017;04;½ zanahoria;assets/ingredientes/017-04.webp;pendiente
+017;05;2 tazas de agua;assets/ingredientes/017-05.webp;pendiente
+017;06;1 cucharadita de aceite;assets/ingredientes/017-06.webp;pendiente
+017;07;¼ cucharadita de sal;assets/ingredientes/017-07.webp;pendiente
+018;01;150 g de pechuga de pollo;assets/ingredientes/018-01.webp;pendiente
+018;02;1 tomate;assets/ingredientes/018-02.webp;pendiente
+018;03;½ pepino;assets/ingredientes/018-03.webp;pendiente
+018;04;1 taza de lechuga;assets/ingredientes/018-04.webp;pendiente
+018;05;2 cucharaditas de aceite;assets/ingredientes/018-05.webp;pendiente
+018;06;1 cucharada de limón;assets/ingredientes/018-06.webp;pendiente
+018;07;¼ cucharadita de sal;assets/ingredientes/018-07.webp;pendiente
+019;01;1 taza de arroz cocido refrigerado (160 g);assets/ingredientes/019-01.webp;pendiente
+019;02;2 huevos;assets/ingredientes/019-02.webp;pendiente
+019;03;½ zanahoria;assets/ingredientes/019-03.webp;pendiente
+019;04;¼ cebolla;assets/ingredientes/019-04.webp;pendiente
+019;05;1 cucharada de aceite;assets/ingredientes/019-05.webp;pendiente
+019;06;1 cucharadita de salsa de soja;assets/ingredientes/019-06.webp;pendiente
+020;01;150 g de garbanzos cocidos escurridos;assets/ingredientes/020-01.webp;pendiente
+020;02;80 g de atún en conserva escurrido;assets/ingredientes/020-02.webp;pendiente
+020;03;1 tomate;assets/ingredientes/020-03.webp;pendiente
+020;04;¼ cebolla;assets/ingredientes/020-04.webp;pendiente
+020;05;1 cucharada de limón;assets/ingredientes/020-05.webp;pendiente
+020;06;1 cucharadita de aceite;assets/ingredientes/020-06.webp;pendiente
+020;07;1 pizca de sal;assets/ingredientes/020-07.webp;pendiente
+021;01;120 g de carne molida;assets/ingredientes/021-01.webp;pendiente
+021;02;1 papa mediana (180 g);assets/ingredientes/021-02.webp;pendiente
+021;03;¼ cebolla;assets/ingredientes/021-03.webp;pendiente
+021;04;½ tomate;assets/ingredientes/021-04.webp;pendiente
+021;05;1 cucharadita de aceite;assets/ingredientes/021-05.webp;pendiente
+021;06;¼ cucharadita de sal;assets/ingredientes/021-06.webp;pendiente
+022;01;150 g de filete de pescado;assets/ingredientes/022-01.webp;pendiente
+022;02;1 papa grande (200 g);assets/ingredientes/022-02.webp;pendiente
+022;03;2 cucharadas de leche;assets/ingredientes/022-03.webp;pendiente
+022;04;1 cucharadita de mantequilla;assets/ingredientes/022-04.webp;pendiente
+022;05;1 cucharadita de aceite;assets/ingredientes/022-05.webp;pendiente
+022;06;1 cucharadita de limón;assets/ingredientes/022-06.webp;pendiente
+022;07;¼ cucharadita de sal;assets/ingredientes/022-07.webp;pendiente
+023;01;150 g de frijoles cocidos;assets/ingredientes/023-01.webp;pendiente
+023;02;1 taza de arroz cocido (160 g);assets/ingredientes/023-02.webp;pendiente
+023;03;1 tomate;assets/ingredientes/023-03.webp;pendiente
+023;04;¼ cebolla;assets/ingredientes/023-04.webp;pendiente
+023;05;1 cucharadita de aceite;assets/ingredientes/023-05.webp;pendiente
+023;06;¼ cucharadita de comino;assets/ingredientes/023-06.webp;pendiente
+023;07;1 pizca de sal;assets/ingredientes/023-07.webp;pendiente
+024;01;120 g de pollo;assets/ingredientes/024-01.webp;pendiente
+024;02;½ taza de arroz crudo (90 g);assets/ingredientes/024-02.webp;pendiente
+024;03;1 taza de agua;assets/ingredientes/024-03.webp;pendiente
+024;04;½ aguacate;assets/ingredientes/024-04.webp;pendiente
+024;05;½ tomate;assets/ingredientes/024-05.webp;pendiente
+024;06;1 cucharadita de aceite;assets/ingredientes/024-06.webp;pendiente
+024;07;1 cucharada de limón;assets/ingredientes/024-07.webp;pendiente
+024;08;¼ cucharadita de sal;assets/ingredientes/024-08.webp;pendiente
+025;01;2 huevos;assets/ingredientes/025-01.webp;pendiente
+025;02;½ zucchini (100 g);assets/ingredientes/025-02.webp;pendiente
+025;03;½ zanahoria;assets/ingredientes/025-03.webp;pendiente
+025;04;¼ cebolla;assets/ingredientes/025-04.webp;pendiente
+025;05;1 cucharada de aceite;assets/ingredientes/025-05.webp;pendiente
+025;06;¼ cucharadita de sal;assets/ingredientes/025-06.webp;pendiente
+026;01;150 g de pollo;assets/ingredientes/026-01.webp;pendiente
+026;02;2 tomates (200 g);assets/ingredientes/026-02.webp;pendiente
+026;03;¼ cebolla;assets/ingredientes/026-03.webp;pendiente
+026;04;1 diente de ajo;assets/ingredientes/026-04.webp;pendiente
+026;05;1 cucharadita de aceite;assets/ingredientes/026-05.webp;pendiente
+026;06;½ taza de agua;assets/ingredientes/026-06.webp;pendiente
+026;07;¼ cucharadita de sal;assets/ingredientes/026-07.webp;pendiente
+027;01;2 papas pequeñas (250 g);assets/ingredientes/027-01.webp;pendiente
+027;02;2 huevos;assets/ingredientes/027-02.webp;pendiente
+027;03;1 cucharada de aceite;assets/ingredientes/027-03.webp;pendiente
+027;04;1 cucharada de limón;assets/ingredientes/027-04.webp;pendiente
+027;05;1 cucharadita de mostaza;assets/ingredientes/027-05.webp;pendiente
+027;06;1 pizca de sal;assets/ingredientes/027-06.webp;pendiente
+028;01;½ taza de arroz (90 g);assets/ingredientes/028-01.webp;pendiente
+028;02;1 taza de agua;assets/ingredientes/028-02.webp;pendiente
+028;03;½ zanahoria;assets/ingredientes/028-03.webp;pendiente
+028;04;¼ pimiento;assets/ingredientes/028-04.webp;pendiente
+028;05;¼ cebolla;assets/ingredientes/028-05.webp;pendiente
+028;06;30 g de queso;assets/ingredientes/028-06.webp;pendiente
+028;07;1 cucharadita de aceite;assets/ingredientes/028-07.webp;pendiente
+028;08;¼ cucharadita de sal;assets/ingredientes/028-08.webp;pendiente
+029;01;150 g de carne molida;assets/ingredientes/029-01.webp;pendiente
+029;02;1 pan de hamburguesa;assets/ingredientes/029-02.webp;pendiente
+029;03;½ tomate;assets/ingredientes/029-03.webp;pendiente
+029;04;2 hojas de lechuga;assets/ingredientes/029-04.webp;pendiente
+029;05;1 cucharadita de aceite;assets/ingredientes/029-05.webp;pendiente
+029;06;¼ cucharadita de sal;assets/ingredientes/029-06.webp;pendiente
+030;01;150 g de garbanzos cocidos;assets/ingredientes/030-01.webp;pendiente
+030;02;½ zucchini;assets/ingredientes/030-02.webp;pendiente
+030;03;½ zanahoria;assets/ingredientes/030-03.webp;pendiente
+030;04;¼ pimiento;assets/ingredientes/030-04.webp;pendiente
+030;05;1 cucharada de aceite;assets/ingredientes/030-05.webp;pendiente
+030;06;¼ cucharadita de pimentón;assets/ingredientes/030-06.webp;pendiente
+030;07;1 pizca de sal;assets/ingredientes/030-07.webp;pendiente
+031;01;150 g de pollo;assets/ingredientes/031-01.webp;pendiente
+031;02;1 papa mediana;assets/ingredientes/031-02.webp;pendiente
+031;03;1 cucharada de limón;assets/ingredientes/031-03.webp;pendiente
+031;04;2 cucharaditas de aceite;assets/ingredientes/031-04.webp;pendiente
+031;05;¼ cucharadita de orégano;assets/ingredientes/031-05.webp;pendiente
+031;06;¼ cucharadita de sal;assets/ingredientes/031-06.webp;pendiente
+032;01;130 g de bistec de res;assets/ingredientes/032-01.webp;pendiente
+032;02;½ cebolla;assets/ingredientes/032-02.webp;pendiente
+032;03;½ taza de arroz;assets/ingredientes/032-03.webp;pendiente
+032;04;1 taza de agua;assets/ingredientes/032-04.webp;pendiente
+032;05;1 cucharada de aceite;assets/ingredientes/032-05.webp;pendiente
+032;06;¼ cucharadita de sal;assets/ingredientes/032-06.webp;pendiente
+033;01;½ taza de quinoa (85 g);assets/ingredientes/033-01.webp;pendiente
+033;02;1 taza de agua;assets/ingredientes/033-02.webp;pendiente
+033;03;½ pepino;assets/ingredientes/033-03.webp;pendiente
+033;04;1 tomate;assets/ingredientes/033-04.webp;pendiente
+033;05;¼ cebolla;assets/ingredientes/033-05.webp;pendiente
+033;06;1 cucharada de limón;assets/ingredientes/033-06.webp;pendiente
+033;07;1 cucharadita de aceite;assets/ingredientes/033-07.webp;pendiente
+033;08;1 pizca de sal;assets/ingredientes/033-08.webp;pendiente
+034;01;1 papa grande (200 g);assets/ingredientes/034-01.webp;pendiente
+034;02;80 g de atún escurrido;assets/ingredientes/034-02.webp;pendiente
+034;03;1 huevo;assets/ingredientes/034-03.webp;pendiente
+034;04;3 cucharadas de pan rallado;assets/ingredientes/034-04.webp;pendiente
+034;05;1 cucharada de aceite;assets/ingredientes/034-05.webp;pendiente
+034;06;1 pizca de sal;assets/ingredientes/034-06.webp;pendiente
+035;01;120 g de pollo;assets/ingredientes/035-01.webp;pendiente
+035;02;40 g de fideos;assets/ingredientes/035-02.webp;pendiente
+035;03;½ zanahoria;assets/ingredientes/035-03.webp;pendiente
+035;04;¼ cebolla;assets/ingredientes/035-04.webp;pendiente
+035;05;2½ tazas de agua;assets/ingredientes/035-05.webp;pendiente
+035;06;¼ cucharadita de sal;assets/ingredientes/035-06.webp;pendiente
+035;07;1 cucharadita de aceite;assets/ingredientes/035-07.webp;pendiente
+036;01;2 tortillas de trigo;assets/ingredientes/036-01.webp;pendiente
+036;02;60 g de queso;assets/ingredientes/036-02.webp;pendiente
+036;03;80 g de frijoles cocidos;assets/ingredientes/036-03.webp;pendiente
+036;04;1 cucharadita de aceite;assets/ingredientes/036-04.webp;pendiente
+037;01;2 zanahorias (160 g);assets/ingredientes/037-01.webp;pendiente
+037;02;1 papa pequeña;assets/ingredientes/037-02.webp;pendiente
+037;03;¼ cebolla;assets/ingredientes/037-03.webp;pendiente
+037;04;2 tazas de agua;assets/ingredientes/037-04.webp;pendiente
+037;05;2 cucharadas de leche;assets/ingredientes/037-05.webp;pendiente
+037;06;1 cucharadita de aceite;assets/ingredientes/037-06.webp;pendiente
+037;07;¼ cucharadita de sal;assets/ingredientes/037-07.webp;pendiente
+038;01;1 tortilla de trigo grande;assets/ingredientes/038-01.webp;pendiente
+038;02;120 g de pollo;assets/ingredientes/038-02.webp;pendiente
+038;03;2 hojas de lechuga;assets/ingredientes/038-03.webp;pendiente
+038;04;½ tomate;assets/ingredientes/038-04.webp;pendiente
+038;05;1 cucharada de yogur;assets/ingredientes/038-05.webp;pendiente
+038;06;1 cucharadita de aceite;assets/ingredientes/038-06.webp;pendiente
+038;07;1 pizca de sal;assets/ingredientes/038-07.webp;pendiente
+039;01;2 rebanadas de pan;assets/ingredientes/039-01.webp;pendiente
+039;02;80 g de atún escurrido;assets/ingredientes/039-02.webp;pendiente
+039;03;½ aguacate;assets/ingredientes/039-03.webp;pendiente
+039;04;1 cucharadita de limón;assets/ingredientes/039-04.webp;pendiente
+039;05;1 pizca de sal;assets/ingredientes/039-05.webp;pendiente
+040;01;1 tortilla de trigo grande;assets/ingredientes/040-01.webp;pendiente
+040;02;3 cucharadas de salsa de tomate;assets/ingredientes/040-02.webp;pendiente
+040;03;60 g de mozzarella;assets/ingredientes/040-03.webp;pendiente
+040;04;¼ cucharadita de orégano;assets/ingredientes/040-04.webp;pendiente
+040;05;½ tomate;assets/ingredientes/040-05.webp;pendiente
+041;01;2 huevos;assets/ingredientes/041-01.webp;pendiente
+041;02;½ aguacate;assets/ingredientes/041-02.webp;pendiente
+041;03;1 tomate;assets/ingredientes/041-03.webp;pendiente
+041;04;1 taza de lechuga;assets/ingredientes/041-04.webp;pendiente
+041;05;1 cucharada de limón;assets/ingredientes/041-05.webp;pendiente
+041;06;1 cucharadita de aceite;assets/ingredientes/041-06.webp;pendiente
+041;07;1 pizca de sal;assets/ingredientes/041-07.webp;pendiente
+042;01;120 g de carne molida;assets/ingredientes/042-01.webp;pendiente
+042;02;3 tortillas de maíz pequeñas;assets/ingredientes/042-02.webp;pendiente
+042;03;¼ cebolla;assets/ingredientes/042-03.webp;pendiente
+042;04;½ tomate;assets/ingredientes/042-04.webp;pendiente
+042;05;1 cucharadita de aceite;assets/ingredientes/042-05.webp;pendiente
+042;06;¼ cucharadita de comino;assets/ingredientes/042-06.webp;pendiente
+042;07;¼ cucharadita de sal;assets/ingredientes/042-07.webp;pendiente
+043;01;1 zucchini mediano (220 g);assets/ingredientes/043-01.webp;pendiente
+043;02;50 g de queso;assets/ingredientes/043-02.webp;pendiente
+043;03;½ tomate;assets/ingredientes/043-03.webp;pendiente
+043;04;2 cucharadas de pan rallado;assets/ingredientes/043-04.webp;pendiente
+043;05;1 cucharadita de aceite;assets/ingredientes/043-05.webp;pendiente
+043;06;1 pizca de sal;assets/ingredientes/043-06.webp;pendiente
+044;01;3 tomates (300 g);assets/ingredientes/044-01.webp;pendiente
+044;02;¼ cebolla;assets/ingredientes/044-02.webp;pendiente
+044;03;1 diente de ajo;assets/ingredientes/044-03.webp;pendiente
+044;04;1 taza de agua;assets/ingredientes/044-04.webp;pendiente
+044;05;1 cucharadita de aceite;assets/ingredientes/044-05.webp;pendiente
+044;06;¼ cucharadita de sal;assets/ingredientes/044-06.webp;pendiente
+044;07;2 rebanadas de pan;assets/ingredientes/044-07.webp;pendiente
+045;01;2 rebanadas de pan;assets/ingredientes/045-01.webp;pendiente
+045;02;100 g de pollo cocido refrigerado;assets/ingredientes/045-02.webp;pendiente
+045;03;40 g de queso;assets/ingredientes/045-03.webp;pendiente
+045;04;1 cucharadita de mostaza;assets/ingredientes/045-04.webp;pendiente
+045;05;1 cucharadita de mantequilla;assets/ingredientes/045-05.webp;pendiente
+046;01;2 papas pequeñas (250 g);assets/ingredientes/046-01.webp;pendiente
+046;02;½ pimiento;assets/ingredientes/046-02.webp;pendiente
+046;03;¼ cebolla;assets/ingredientes/046-03.webp;pendiente
+046;04;1 cucharada de aceite;assets/ingredientes/046-04.webp;pendiente
+046;05;¼ cucharadita de pimentón;assets/ingredientes/046-05.webp;pendiente
+046;06;¼ cucharadita de sal;assets/ingredientes/046-06.webp;pendiente
+047;01;2 tomates (200 g);assets/ingredientes/047-01.webp;pendiente
+047;02;80 g de mozzarella fresca;assets/ingredientes/047-02.webp;pendiente
+047;03;5 hojas de albahaca;assets/ingredientes/047-03.webp;pendiente
+047;04;1 cucharadita de aceite;assets/ingredientes/047-04.webp;pendiente
+047;05;1 pizca de sal;assets/ingredientes/047-05.webp;pendiente
+047;06;2 rebanadas de pan;assets/ingredientes/047-06.webp;pendiente
+048;01;130 g de pollo;assets/ingredientes/048-01.webp;pendiente
+048;02;150 g de brócoli;assets/ingredientes/048-02.webp;pendiente
+048;03;1 cucharada de aceite;assets/ingredientes/048-03.webp;pendiente
+048;04;1 cucharadita de salsa de soja;assets/ingredientes/048-04.webp;pendiente
+048;05;1 diente de ajo;assets/ingredientes/048-05.webp;pendiente
+049;01;2 huevos;assets/ingredientes/049-01.webp;pendiente
+049;02;100 g de champiñones;assets/ingredientes/049-02.webp;pendiente
+049;03;1 cucharadita de aceite;assets/ingredientes/049-03.webp;pendiente
+049;04;1 pizca de sal;assets/ingredientes/049-04.webp;pendiente
+049;05;1 cucharada de queso rallado;assets/ingredientes/049-05.webp;pendiente
+050;01;120 g de garbanzos cocidos;assets/ingredientes/050-01.webp;pendiente
+050;02;2 rebanadas de pan;assets/ingredientes/050-02.webp;pendiente
+050;03;1 cucharada de limón;assets/ingredientes/050-03.webp;pendiente
+050;04;1 cucharadita de aceite;assets/ingredientes/050-04.webp;pendiente
+050;05;¼ cucharadita de comino;assets/ingredientes/050-05.webp;pendiente
+050;06;1 pizca de sal;assets/ingredientes/050-06.webp;pendiente
+051;01;150 g de filete de pescado;assets/ingredientes/051-01.webp;pendiente
+051;02;½ zanahoria;assets/ingredientes/051-02.webp;pendiente
+051;03;100 g de brócoli;assets/ingredientes/051-03.webp;pendiente
+051;04;1 cucharadita de aceite;assets/ingredientes/051-04.webp;pendiente
+051;05;1 cucharada de limón;assets/ingredientes/051-05.webp;pendiente
+051;06;¼ cucharadita de sal;assets/ingredientes/051-06.webp;pendiente
+052;01;2 huevos;assets/ingredientes/052-01.webp;pendiente
+052;02;200 g de tomate triturado;assets/ingredientes/052-02.webp;pendiente
+052;03;¼ cebolla;assets/ingredientes/052-03.webp;pendiente
+052;04;1 cucharadita de aceite;assets/ingredientes/052-04.webp;pendiente
+052;05;¼ cucharadita de pimentón;assets/ingredientes/052-05.webp;pendiente
+052;06;1 pizca de sal;assets/ingredientes/052-06.webp;pendiente
+053;01;1 berenjena pequeña (200 g);assets/ingredientes/053-01.webp;pendiente
+053;02;50 g de queso;assets/ingredientes/053-02.webp;pendiente
+053;03;3 cucharadas de salsa de tomate;assets/ingredientes/053-03.webp;pendiente
+053;04;1 cucharada de aceite;assets/ingredientes/053-04.webp;pendiente
+053;05;¼ cucharadita de orégano;assets/ingredientes/053-05.webp;pendiente
+053;06;1 pizca de sal;assets/ingredientes/053-06.webp;pendiente
+054;01;½ taza de harina de maíz precocida;assets/ingredientes/054-01.webp;pendiente
+054;02;½ taza de agua tibia;assets/ingredientes/054-02.webp;pendiente
+054;03;100 g de frijoles cocidos;assets/ingredientes/054-03.webp;pendiente
+054;04;30 g de queso;assets/ingredientes/054-04.webp;pendiente
+054;05;1 cucharadita de aceite;assets/ingredientes/054-05.webp;pendiente
+054;06;1 pizca de sal;assets/ingredientes/054-06.webp;pendiente
+055;01;120 g de pollo cocido;assets/ingredientes/055-01.webp;pendiente
+055;02;1 manzana pequeña;assets/ingredientes/055-02.webp;pendiente
+055;03;1 taza de lechuga;assets/ingredientes/055-03.webp;pendiente
+055;04;2 cucharadas de yogur natural;assets/ingredientes/055-04.webp;pendiente
+055;05;1 cucharadita de limón;assets/ingredientes/055-05.webp;pendiente
+055;06;1 pizca de sal;assets/ingredientes/055-06.webp;pendiente
+056;01;100 g de pasta;assets/ingredientes/056-01.webp;recorte de referencia incluido
+056;02;1 tomate mediano (120 g);assets/ingredientes/056-02.webp;recorte de referencia incluido
+056;03;2 cucharadas de crema de leche;assets/ingredientes/056-03.webp;recorte de referencia incluido
+056;04;1 cucharadita de aceite de oliva;assets/ingredientes/056-04.webp;recorte de referencia incluido
+056;05;¼ cucharadita de sal;assets/ingredientes/056-05.webp;recorte de referencia incluido
+056;06;1 pizca de pimienta;assets/ingredientes/056-06.webp;recorte de referencia incluido
+057;01;100 g de espaguetis;assets/ingredientes/057-01.webp;pendiente
+057;02;2 dientes de ajo;assets/ingredientes/057-02.webp;pendiente
+057;03;1 cucharada de aceite;assets/ingredientes/057-03.webp;pendiente
+057;04;¼ cucharadita de sal;assets/ingredientes/057-04.webp;pendiente
+057;05;1 cucharada de perejil picado;assets/ingredientes/057-05.webp;pendiente
+058;01;100 g de pasta;assets/ingredientes/058-01.webp;pendiente
+058;02;80 g de atún escurrido;assets/ingredientes/058-02.webp;pendiente
+058;03;150 g de tomate triturado;assets/ingredientes/058-03.webp;pendiente
+058;04;¼ cebolla;assets/ingredientes/058-04.webp;pendiente
+058;05;1 cucharadita de aceite;assets/ingredientes/058-05.webp;pendiente
+058;06;1 pizca de sal;assets/ingredientes/058-06.webp;pendiente
+059;01;100 g de macarrones;assets/ingredientes/059-01.webp;pendiente
+059;02;50 g de queso rallado;assets/ingredientes/059-02.webp;pendiente
+059;03;100 ml de leche;assets/ingredientes/059-03.webp;pendiente
+059;04;1 cucharadita de mantequilla;assets/ingredientes/059-04.webp;pendiente
+059;05;1 cucharadita de harina;assets/ingredientes/059-05.webp;pendiente
+059;06;1 pizca de sal;assets/ingredientes/059-06.webp;pendiente
+060;01;100 g de pasta;assets/ingredientes/060-01.webp;pendiente
+060;02;60 g de ricota;assets/ingredientes/060-02.webp;pendiente
+060;03;1 taza de espinaca;assets/ingredientes/060-03.webp;pendiente
+060;04;1 diente de ajo;assets/ingredientes/060-04.webp;pendiente
+060;05;1 cucharadita de aceite;assets/ingredientes/060-05.webp;pendiente
+060;06;1 pizca de sal;assets/ingredientes/060-06.webp;pendiente
+061;01;100 g de fideos;assets/ingredientes/061-01.webp;pendiente
+061;02;½ zanahoria;assets/ingredientes/061-02.webp;pendiente
+061;03;¼ pimiento;assets/ingredientes/061-03.webp;pendiente
+061;04;½ zucchini;assets/ingredientes/061-04.webp;pendiente
+061;05;1 cucharada de aceite;assets/ingredientes/061-05.webp;pendiente
+061;06;2 cucharaditas de salsa de soja;assets/ingredientes/061-06.webp;pendiente
+062;01;100 g de pasta;assets/ingredientes/062-01.webp;pendiente
+062;02;120 g de carne molida;assets/ingredientes/062-02.webp;pendiente
+062;03;150 g de tomate triturado;assets/ingredientes/062-03.webp;pendiente
+062;04;¼ cebolla;assets/ingredientes/062-04.webp;pendiente
+062;05;1 cucharadita de aceite;assets/ingredientes/062-05.webp;pendiente
+062;06;¼ cucharadita de sal;assets/ingredientes/062-06.webp;pendiente
+063;01;100 g de pasta;assets/ingredientes/063-01.webp;pendiente
+063;02;100 g de champiñones;assets/ingredientes/063-02.webp;pendiente
+063;03;3 cucharadas de crema de leche;assets/ingredientes/063-03.webp;pendiente
+063;04;1 cucharadita de aceite;assets/ingredientes/063-04.webp;pendiente
+063;05;1 diente de ajo;assets/ingredientes/063-05.webp;pendiente
+063;06;1 pizca de sal;assets/ingredientes/063-06.webp;pendiente
+064;01;¼ taza de arroz (45 g);assets/ingredientes/064-01.webp;pendiente
+064;02;¼ taza de lentejas (45 g);assets/ingredientes/064-02.webp;pendiente
+064;03;½ cebolla;assets/ingredientes/064-03.webp;pendiente
+064;04;1½ tazas de agua;assets/ingredientes/064-04.webp;pendiente
+064;05;1 cucharada de aceite;assets/ingredientes/064-05.webp;pendiente
+064;06;¼ cucharadita de sal;assets/ingredientes/064-06.webp;pendiente
+065;01;½ taza de polenta instantánea (70 g);assets/ingredientes/065-01.webp;pendiente
+065;02;2 tazas de agua;assets/ingredientes/065-02.webp;pendiente
+065;03;100 g de tomate triturado;assets/ingredientes/065-03.webp;pendiente
+065;04;30 g de queso;assets/ingredientes/065-04.webp;pendiente
+065;05;1 cucharadita de aceite;assets/ingredientes/065-05.webp;pendiente
+065;06;¼ cucharadita de sal;assets/ingredientes/065-06.webp;pendiente
+066;01;2 papas pequeñas (250 g);assets/ingredientes/066-01.webp;pendiente
+066;02;50 g de queso;assets/ingredientes/066-02.webp;pendiente
+066;03;1 cucharada de aceite;assets/ingredientes/066-03.webp;pendiente
+066;04;¼ cucharadita de pimentón;assets/ingredientes/066-04.webp;pendiente
+066;05;¼ cucharadita de sal;assets/ingredientes/066-05.webp;pendiente
+067;01;100 g de pasta;assets/ingredientes/067-01.webp;pendiente
+067;02;1 zanahoria grande;assets/ingredientes/067-02.webp;pendiente
+067;03;¼ cebolla;assets/ingredientes/067-03.webp;pendiente
+067;04;2 cucharadas de leche;assets/ingredientes/067-04.webp;pendiente
+067;05;1 cucharadita de aceite;assets/ingredientes/067-05.webp;pendiente
+067;06;1 pizca de sal;assets/ingredientes/067-06.webp;pendiente
+068;01;150 g de garbanzos cocidos;assets/ingredientes/068-01.webp;pendiente
+068;02;½ taza de arroz (90 g);assets/ingredientes/068-02.webp;pendiente
+068;03;1 taza de agua;assets/ingredientes/068-03.webp;pendiente
+068;04;100 g de tomate triturado;assets/ingredientes/068-04.webp;pendiente
+068;05;¼ cebolla;assets/ingredientes/068-05.webp;pendiente
+068;06;1 cucharadita de aceite;assets/ingredientes/068-06.webp;pendiente
+068;07;¼ cucharadita de comino;assets/ingredientes/068-07.webp;pendiente
+068;08;1 pizca de sal;assets/ingredientes/068-08.webp;pendiente
+069;01;100 g de pasta;assets/ingredientes/069-01.webp;pendiente
+069;02;1 cucharada de limón;assets/ingredientes/069-02.webp;pendiente
+069;03;1 cucharadita de ralladura de limón;assets/ingredientes/069-03.webp;pendiente
+069;04;1 cucharada de aceite;assets/ingredientes/069-04.webp;pendiente
+069;05;2 cucharadas de perejil picado;assets/ingredientes/069-05.webp;pendiente
+069;06;1 pizca de sal;assets/ingredientes/069-06.webp;pendiente
+070;01;½ taza de arroz (90 g);assets/ingredientes/070-01.webp;pendiente
+070;02;100 g de champiñones;assets/ingredientes/070-02.webp;pendiente
+070;03;¼ cebolla;assets/ingredientes/070-03.webp;pendiente
+070;04;1½ tazas de agua caliente;assets/ingredientes/070-04.webp;pendiente
+070;05;30 g de queso;assets/ingredientes/070-05.webp;pendiente
+070;06;1 cucharadita de aceite;assets/ingredientes/070-06.webp;pendiente
+070;07;¼ cucharadita de sal;assets/ingredientes/070-07.webp;pendiente
+071;01;¼ taza de maíz para palomitas (45 g);assets/ingredientes/071-01.webp;pendiente
+071;02;1 cucharadita de aceite;assets/ingredientes/071-02.webp;pendiente
+071;03;1 pizca de sal;assets/ingredientes/071-03.webp;pendiente
+072;01;120 g de garbanzos cocidos;assets/ingredientes/072-01.webp;pendiente
+072;02;1 cucharada de limón;assets/ingredientes/072-02.webp;pendiente
+072;03;1 cucharadita de aceite;assets/ingredientes/072-03.webp;pendiente
+072;04;¼ cucharadita de comino;assets/ingredientes/072-04.webp;pendiente
+072;05;1 zanahoria;assets/ingredientes/072-05.webp;pendiente
+072;06;1 pizca de sal;assets/ingredientes/072-06.webp;pendiente
+073;01;2 rebanadas de pan;assets/ingredientes/073-01.webp;pendiente
+073;02;1 tomate;assets/ingredientes/073-02.webp;pendiente
+073;03;1 diente de ajo;assets/ingredientes/073-03.webp;pendiente
+073;04;1 cucharadita de aceite;assets/ingredientes/073-04.webp;pendiente
+073;05;3 hojas de albahaca;assets/ingredientes/073-05.webp;pendiente
+073;06;1 pizca de sal;assets/ingredientes/073-06.webp;pendiente
+074;01;½ pepino grande;assets/ingredientes/074-01.webp;pendiente
+074;02;100 g de yogur natural;assets/ingredientes/074-02.webp;pendiente
+074;03;1 cucharadita de limón;assets/ingredientes/074-03.webp;pendiente
+074;04;¼ cucharadita de orégano;assets/ingredientes/074-04.webp;pendiente
+074;05;1 pizca de sal;assets/ingredientes/074-05.webp;pendiente
+075;01;150 g de garbanzos cocidos;assets/ingredientes/075-01.webp;pendiente
+075;02;1 cucharadita de aceite;assets/ingredientes/075-02.webp;pendiente
+075;03;¼ cucharadita de pimentón;assets/ingredientes/075-03.webp;pendiente
+075;04;¼ cucharadita de comino;assets/ingredientes/075-04.webp;pendiente
+075;05;1 pizca de sal;assets/ingredientes/075-05.webp;pendiente
+076;01;1 manzana grande;assets/ingredientes/076-01.webp;pendiente
+076;02;¼ cucharadita de canela;assets/ingredientes/076-02.webp;pendiente
+077;01;3 lonjas de pavo cocido (60 g);assets/ingredientes/077-01.webp;pendiente
+077;02;40 g de queso;assets/ingredientes/077-02.webp;pendiente
+077;03;½ zanahoria;assets/ingredientes/077-03.webp;pendiente
+077;04;1 cucharadita de mostaza;assets/ingredientes/077-04.webp;pendiente
+078;01;2 rebanadas de pan;assets/ingredientes/078-01.webp;pendiente
+078;02;40 g de queso;assets/ingredientes/078-02.webp;pendiente
+078;03;¼ cucharadita de orégano;assets/ingredientes/078-03.webp;pendiente
+078;04;1 cucharadita de aceite;assets/ingredientes/078-04.webp;pendiente
+079;01;4 cucharadas de avena (30 g);assets/ingredientes/079-01.webp;pendiente
+079;02;2 cucharadas de mantequilla de maní;assets/ingredientes/079-02.webp;pendiente
+079;03;1 cucharadita de miel;assets/ingredientes/079-03.webp;pendiente
+079;04;1 cucharadita de cacao;assets/ingredientes/079-04.webp;pendiente
+080;01;100 g de maíz cocido escurrido;assets/ingredientes/080-01.webp;pendiente
+080;02;½ aguacate;assets/ingredientes/080-02.webp;pendiente
+080;03;½ tomate;assets/ingredientes/080-03.webp;pendiente
+080;04;1 cucharada de limón;assets/ingredientes/080-04.webp;pendiente
+080;05;1 pizca de sal;assets/ingredientes/080-05.webp;pendiente
+081;01;1 manzana;assets/ingredientes/081-01.webp;pendiente
+081;02;1 cucharadita de mantequilla;assets/ingredientes/081-02.webp;pendiente
+081;03;¼ cucharadita de canela;assets/ingredientes/081-03.webp;pendiente
+081;04;1 cucharadita de azúcar;assets/ingredientes/081-04.webp;pendiente
+081;05;2 cucharadas de agua;assets/ingredientes/081-05.webp;pendiente
+082;01;170 g de yogur espeso natural;assets/ingredientes/082-01.webp;pendiente
+082;02;1 cucharada de cacao sin azúcar;assets/ingredientes/082-02.webp;pendiente
+082;03;2 cucharaditas de miel;assets/ingredientes/082-03.webp;pendiente
+083;01;1 banana madura pero firme;assets/ingredientes/083-01.webp;pendiente
+083;02;1 cucharadita de mantequilla;assets/ingredientes/083-02.webp;pendiente
+083;03;¼ cucharadita de canela;assets/ingredientes/083-03.webp;pendiente
+084;01;¼ taza de arroz (45 g);assets/ingredientes/084-01.webp;pendiente
+084;02;½ taza de agua;assets/ingredientes/084-02.webp;pendiente
+084;03;1 taza de leche;assets/ingredientes/084-03.webp;pendiente
+084;04;1 cucharada de azúcar;assets/ingredientes/084-04.webp;pendiente
+084;05;¼ cucharadita de canela;assets/ingredientes/084-05.webp;pendiente
+085;01;3 cucharadas de harina (24 g);assets/ingredientes/085-01.webp;pendiente
+085;02;1 cucharada de cacao;assets/ingredientes/085-02.webp;pendiente
+085;03;1 cucharada de azúcar;assets/ingredientes/085-03.webp;pendiente
+085;04;¼ cucharadita de polvo de hornear;assets/ingredientes/085-04.webp;pendiente
+085;05;3 cucharadas de leche;assets/ingredientes/085-05.webp;pendiente
+085;06;1 cucharada de aceite;assets/ingredientes/085-06.webp;pendiente
+086;01;120 g de fresas;assets/ingredientes/086-01.webp;pendiente
+086;02;100 g de yogur natural;assets/ingredientes/086-02.webp;pendiente
+086;03;15 g de chocolate;assets/ingredientes/086-03.webp;pendiente
+086;04;1 cucharadita de miel;assets/ingredientes/086-04.webp;pendiente
+087;01;1 pera grande;assets/ingredientes/087-01.webp;pendiente
+087;02;¼ taza de agua;assets/ingredientes/087-02.webp;pendiente
+087;03;¼ cucharadita de canela;assets/ingredientes/087-03.webp;pendiente
+087;04;1 cucharadita de limón;assets/ingredientes/087-04.webp;pendiente
+088;01;1 banana madura;assets/ingredientes/088-01.webp;pendiente
+088;02;½ taza de avena (40 g);assets/ingredientes/088-02.webp;pendiente
+088;03;1 cucharada de chispas de chocolate;assets/ingredientes/088-03.webp;pendiente
+088;04;¼ cucharadita de canela;assets/ingredientes/088-04.webp;pendiente
+089;01;2 rebanadas de pan;assets/ingredientes/089-01.webp;pendiente
+089;02;1 cucharada de mantequilla de maní;assets/ingredientes/089-02.webp;pendiente
+089;03;1 cucharadita de cacao;assets/ingredientes/089-03.webp;pendiente
+089;04;1 cucharadita de miel;assets/ingredientes/089-04.webp;pendiente
+090;01;1 banana grande congelada en rodajas;assets/ingredientes/090-01.webp;pendiente
+090;02;2 cucharadas de leche;assets/ingredientes/090-02.webp;pendiente
+090;03;1 cucharadita de cacao;assets/ingredientes/090-03.webp;pendiente
+091;01;1 taza de arroz cocido (160 g);assets/ingredientes/091-01.webp;pendiente
+091;02;80 g de atún escurrido;assets/ingredientes/091-02.webp;pendiente
+091;03;3 cucharadas de maíz cocido;assets/ingredientes/091-03.webp;pendiente
+091;04;1 cucharadita de aceite;assets/ingredientes/091-04.webp;pendiente
+091;05;1 cucharada de limón;assets/ingredientes/091-05.webp;pendiente
+092;01;50 g de fideos finos;assets/ingredientes/092-01.webp;pendiente
+092;02;1 huevo;assets/ingredientes/092-02.webp;pendiente
+092;03;2 tazas de agua;assets/ingredientes/092-03.webp;pendiente
+092;04;¼ cucharadita de sal;assets/ingredientes/092-04.webp;pendiente
+092;05;¼ cucharadita de orégano;assets/ingredientes/092-05.webp;pendiente
+093;01;1 huevo;assets/ingredientes/093-01.webp;pendiente
+093;02;3 cucharadas de avena;assets/ingredientes/093-02.webp;pendiente
+093;03;3 cucharadas de leche;assets/ingredientes/093-03.webp;pendiente
+093;04;1 cucharadita de aceite;assets/ingredientes/093-04.webp;pendiente
+093;05;1 pizca de sal;assets/ingredientes/093-05.webp;pendiente
+094;01;1 papa grande (220 g);assets/ingredientes/094-01.webp;pendiente
+094;02;80 g de atún escurrido;assets/ingredientes/094-02.webp;pendiente
+094;03;1 cucharadita de aceite;assets/ingredientes/094-03.webp;pendiente
+094;04;1 cucharada de limón;assets/ingredientes/094-04.webp;pendiente
+094;05;1 pizca de sal;assets/ingredientes/094-05.webp;pendiente
+095;01;100 g de pasta de cocción rápida;assets/ingredientes/095-01.webp;pendiente
+095;02;1 cucharada de mantequilla;assets/ingredientes/095-02.webp;pendiente
+095;03;30 g de queso rallado;assets/ingredientes/095-03.webp;pendiente
+095;04;1 pizca de sal;assets/ingredientes/095-04.webp;pendiente
+096;01;150 g de frijoles cocidos;assets/ingredientes/096-01.webp;pendiente
+096;02;2 tortillas de maíz;assets/ingredientes/096-02.webp;pendiente
+096;03;¼ cucharadita de comino;assets/ingredientes/096-03.webp;pendiente
+096;04;1 cucharadita de aceite;assets/ingredientes/096-04.webp;pendiente
+096;05;1 pizca de sal;assets/ingredientes/096-05.webp;pendiente
+097;01;2 rebanadas de pan;assets/ingredientes/097-01.webp;pendiente
+097;02;2 huevos;assets/ingredientes/097-02.webp;pendiente
+097;03;1 cucharadita de mostaza;assets/ingredientes/097-03.webp;pendiente
+097;04;1 cucharada de yogur natural;assets/ingredientes/097-04.webp;pendiente
+097;05;1 pizca de sal;assets/ingredientes/097-05.webp;pendiente
+098;01;½ taza de cuscús instantáneo (80 g);assets/ingredientes/098-01.webp;pendiente
+098;02;½ taza de agua caliente;assets/ingredientes/098-02.webp;pendiente
+098;03;100 g de garbanzos cocidos;assets/ingredientes/098-03.webp;pendiente
+098;04;1 cucharadita de aceite;assets/ingredientes/098-04.webp;pendiente
+098;05;1 cucharada de limón;assets/ingredientes/098-05.webp;pendiente
+098;06;1 pizca de sal;assets/ingredientes/098-06.webp;pendiente
+099;01;1 taza de arroz cocido (160 g);assets/ingredientes/099-01.webp;pendiente
+099;02;1 huevo;assets/ingredientes/099-02.webp;pendiente
+099;03;1 cucharadita de aceite;assets/ingredientes/099-03.webp;pendiente
+099;04;1 cucharadita de salsa de soja;assets/ingredientes/099-04.webp;pendiente
+100;01;2 rebanadas de pan;assets/ingredientes/100-01.webp;pendiente
+100;02;100 g de garbanzos cocidos;assets/ingredientes/100-02.webp;pendiente
+100;03;½ tomate;assets/ingredientes/100-03.webp;pendiente
+100;04;1 cucharadita de aceite;assets/ingredientes/100-04.webp;pendiente
+100;05;1 cucharadita de limón;assets/ingredientes/100-05.webp;pendiente
+100;06;1 pizca de sal;assets/ingredientes/100-06.webp;pendiente
